@@ -1,0 +1,27 @@
+; Engine configuration file.
+; Prefer editing project settings through the Godot editor when possible.
+;
+; Format:
+;   [section]
+;   param=value
+
+config_version=5
+
+[application]
+
+config/name="MyRTS"
+config/features=PackedStringArray("4.6", "C#", "Forward Plus")
+run/main_scene="res://scenes/Main.tscn"
+
+[display]
+
+window/size/viewport_width=1280
+window/size/viewport_height=720
+
+[dotnet]
+
+project/assembly_name="MyRTS"
+
+[rendering]
+
+renderer/rendering_method="forward_plus"
