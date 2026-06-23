@@ -1,0 +1,10 @@
+.godot/
+.vs/
+.serena/
+
+bin/
+obj/
+
+*.user
+*.rsuser
+*.suo
